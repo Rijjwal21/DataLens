@@ -1,0 +1,5 @@
+{
+  "name": "DataLens",
+  "description": "An automated data analysis platform that performs exploratory data analysis, generates visual insights, and suggests machine learning models using Gemini AI.",
+  "requestFramePermissions": []
+}
